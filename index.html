@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-project="4">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +10,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+<script>(function(){try{var r=document.documentElement;r.dataset.theme=localStorage.getItem("liquid-theme")||"dark";r.lang=localStorage.getItem("liquid-lang")||"en"}catch(e){document.documentElement.dataset.theme="dark"}})();</script>
+<link rel="stylesheet" href="liquid-glass.css?v=1">
+  <link rel="stylesheet" href="demo-extra.css?v=1">
 </head>
 <body>
   <div class="app-shell">
@@ -64,5 +67,8 @@
   </div>
   <div class="toast" id="toast" role="status"><span class="toast-icon">✓</span><span id="toast-message">Order placed successfully</span></div>
   <script src="app.js"></script>
+<script src="demo-kit.js" defer></script>
+  <script src="demo-enhancements.js" defer></script>
+  <script src="liquid-ui.js?v=1" defer></script>
 </body>
 </html>
